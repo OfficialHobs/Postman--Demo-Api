@@ -4,7 +4,7 @@
 
 <img width="1073" height="892" alt="image" src="https://github.com/user-attachments/assets/bf90ea2b-2b1f-4c8d-a830-9a2a9eaaa5e8" />
 
-**Testing - RE-registering an already existing user**
+**Testing - Re-registering an already existing user**
   - this test is to see whether API would accept a duplicate registration. (which should not be)
 
 
