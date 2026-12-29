@@ -7,7 +7,7 @@
 
 
 
-**Below is a snapshot of this**
+**Below is a screenshot of this**
 
 <img width="1067" height="906" alt="image" src="https://github.com/user-attachments/assets/9846cbe3-f090-4e14-b223-5cb8fae16f8d" />
 
